@@ -86,8 +86,8 @@ class SpotifyController:
         cf = tkinter.font.Font(family="WarTextInverse", size=24)
         cf_small = tkinter.font.Font(family="WarTextInverse", size=18)
         ny = tkinter.font.Font(family="NewYorkSmall", size=18, weight="bold")
-        bb = tkinter.font.Font(family="ByteBounceFont", size=20)
-        bbSearchBox = tkinter.font.Font(family="ByteBounceFont", size=24)
+        bb = tkinter.font.Font(family="ByteBounce", size=20)
+        bbSearchBox = tkinter.font.Font(family="ByteBounce", size=24)
 
         self.theme_button = Button(
             self.bg_label,
